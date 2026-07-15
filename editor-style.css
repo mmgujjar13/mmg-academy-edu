@@ -1,0 +1,34 @@
+/**
+ * Editor styles: make the block editor canvas approximate the front-end
+ * typography and colors so authors aren't surprised by the published result.
+ *
+ * @package MMG_Academy_Edu
+ */
+
+body {
+	font-family: -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+	color: #24292f;
+}
+
+h1,
+h2,
+h3,
+h4 {
+	color: #10243e;
+}
+
+a {
+	color: #17335a;
+}
+
+.wp-block-button__link {
+	background: #d4a017;
+	color: #10243e;
+	border-radius: 10px;
+}
+
+blockquote {
+	border-left: 4px solid #d4a017;
+	padding-left: 16px;
+	color: #5b6572;
+}
