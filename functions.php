@@ -13,7 +13,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit; // Exit if accessed directly.
 }
 
-define( 'MMG_ACADEMY_EDU_VERSION', '1.0.3' );
+define( 'MMG_ACADEMY_EDU_VERSION', '1.0.6' );
 define( 'MMG_ACADEMY_EDU_DIR', get_template_directory() );
 define( 'MMG_ACADEMY_EDU_URI', get_template_directory_uri() );
 

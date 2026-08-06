@@ -1,12 +1,11 @@
 /*
 Theme Name: MMG Academy Edu
-Theme URI: https://github.com/mmgujjar13/mmg-academy-edu
 Author: Mukesh Gujjar
-Author URI: https://profiles.wordpress.org/mmgujjar13/
+Author URI: https://wpfolks.org/folk/mukeshgujjar
 Description: A clean, accessible WordPress theme built for K-12 schools and academies covering grades 5 to 12. Built with an object-oriented architecture and full WordPress coding standards compliance. Features front-page program sections, custom nav walker, widgetized areas, and Customizer-driven branding.
-Version: 1.0.3
+Version: 1.0.6
 Requires at least: 6.0
-Tested up to: 6.6
+Tested up to: 7.0
 Requires PHP: 7.4
 License: GNU General Public License v2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
@@ -53,12 +52,34 @@ along with this program. If not, see https://www.gnu.org/licenses/gpl-2.0.html.
 	box-sizing: border-box;
 }
 
+html {
+	overflow-x: hidden;
+}
+
 body {
 	margin: 0;
+	overflow-x: hidden;
 	font-family: -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
 	color: var(--ae-text);
 	background: var(--ae-bg);
 	line-height: 1.6;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+.entry-title,
+.page-title,
+.site-title,
+p,
+a {
+	overflow-wrap: break-word;
+	word-wrap: break-word;
+	word-break: break-word;
+	hyphens: auto;
 }
 
 img {
@@ -95,6 +116,18 @@ a:focus {
 
 .skip-link:focus {
 	left: 10px;
+	top: 0;
+	z-index: 100000;
+}
+
+body.admin-bar .skip-link:focus {
+	top: 32px;
+}
+
+@media screen and (max-width: 782px) {
+	body.admin-bar .skip-link:focus {
+		top: 46px;
+	}
 }
 
 /* -----------------------------------------------------------
@@ -191,13 +224,19 @@ a:focus {
 	position: relative;
 }
 
-.ae-primary-nav li:hover > .sub-menu {
+.ae-primary-nav li:hover > .sub-menu,
+.ae-primary-nav li:focus-within > .sub-menu {
 	display: block;
 	position: absolute;
 	background: var(--ae-navy-light);
 	min-width: 200px;
 	padding: 6px;
 	border-radius: var(--ae-radius);
+	z-index: 10;
+}
+
+.ae-primary-nav .sub-menu li {
+	position: static;
 }
 
 /* -----------------------------------------------------------
@@ -233,6 +272,10 @@ a:focus {
 .ae-btn:hover {
 	background: var(--ae-gold-light);
 	color: var(--ae-navy);
+}
+
+.ae-front-page-content {
+	padding: 30px 20px 0;
 }
 
 .ae-grades {

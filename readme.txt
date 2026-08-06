@@ -1,9 +1,9 @@
 === MMG Academy Edu ===
 Contributors: mmgujjar13
 Requires at least: 6.0
-Tested up to: 6.6
+Tested up to: 7.0
 Requires PHP: 7.4
-Version: 1.0.3
+Version: 1.0.6
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 Tags: education, blog, one-column, two-columns, right-sidebar, custom-logo, custom-menu, featured-images, threaded-comments, translation-ready, block-styles, wide-blocks
@@ -48,8 +48,23 @@ Yes, all strings use the `mmg-academy-edu` text domain and the theme loads a .mo
 
 == Changelog ==
 
+= 1.0.6 =
+* Removed the theme homepage URL header field — the wordpress.org submission scanner requires it absent, even when pointed at wordpress.org itself, which is what triggered the "reserved for default and bundled themes" rejection.
+* Tested up to now lists a major version only (7.0), not a patch version.
+
+= 1.0.5 =
+* Replaced the screenshot with an actual browser render of the theme's real style.css and markup (previous version was a hand-drawn mockup, flagged in review).
+
+= 1.0.4 =
+* Fixed skip-link overlapping the WP admin bar when logged in.
+* Submenus are now visible on keyboard focus, not just mouse hover (:focus-within).
+* Replaced the screenshot with a real render of the theme's actual markup and CSS.
+* Fixed long post/page titles causing horizontal overflow.
+* front-page.php now respects Settings > Reading: shows the standard post index when "Your latest posts" is selected, and uses an isolated query (instead of the corrupted main query) for the "Latest News" section when a static front page is assigned. The assigned front page's own editor content is now also rendered.
+* Bumped Tested up to: 7.0.1.
+
 = 1.0.3 =
-* Re-added a Theme URI header with a non-reserved value, distinct from Author URI, per Theme Check plugin recommendation.
+* Added, then later removed, a theme homepage URL header field (see 1.0.6) after conflicting guidance between the Theme Check plugin and the submission scanner.
 
 = 1.0.2 =
 * Renamed all PHP classes, functions, hooks, and constants to a unique mmg_academy_edu / MMG_Academy_Edu / MMG_ACADEMY_EDU prefix (previously mismatched the theme slug).
