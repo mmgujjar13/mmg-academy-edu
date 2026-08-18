@@ -3,10 +3,13 @@ Contributors: mmgujjar13
 Requires at least: 6.0
 Tested up to: 7.0
 Requires PHP: 7.4
-Version: 1.0.6
+Version: 1.0.7
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 Tags: education, blog, one-column, two-columns, right-sidebar, custom-logo, custom-menu, featured-images, threaded-comments, translation-ready, block-styles, wide-blocks
+
+MMG Academy Edu WordPress Theme, Copyright 2026 Mukesh Gujjar
+MMG Academy Edu is distributed under the terms of the GNU GPL v2 (or later)
 
 A clean, accessible theme for K-12 academies serving grades 5 through 12, built with an object-oriented codebase and full WordPress coding-standards compliance.
 
@@ -47,6 +50,9 @@ Yes. The grade bands shown on the front page are generated through a PHP filter 
 Yes, all strings use the `mmg-academy-edu` text domain and the theme loads a .mo/.po file from the /languages directory if present.
 
 == Changelog ==
+
+= 1.0.7 =
+* Added an explicit copyright and license notice to readme.txt (previously only the License/License URI header fields were present, no prose statement).
 
 = 1.0.6 =
 * Removed the theme homepage URL header field — the wordpress.org submission scanner requires it absent, even when pointed at wordpress.org itself, which is what triggered the "reserved for default and bundled themes" rejection.
