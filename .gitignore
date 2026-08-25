@@ -1,0 +1,20 @@
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor/IDE
+.vscode/
+.idea/
+*.sublime-*
+
+# Dependency directories (if you later add build tooling)
+node_modules/
+vendor/
+
+# Build output
+*.zip
+/dist/
+/build/
+
+# Local env files
+.env
